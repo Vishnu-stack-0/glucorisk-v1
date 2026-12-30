@@ -62,5 +62,7 @@ diabetes-prediction-ml-main/
 ## Disclaimer
 This application is intended for educational and research purposes only. It does not diagnose diabetes or replace professional medical advice or laboratory testing.
 
+https://glucorisk-v1.streamlit.app/
+
 ## Author
 Vishnu
